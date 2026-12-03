@@ -61,6 +61,7 @@ Les énoncés se trouvent dans [`exercices/exercices.md`](./exercices/exercices.
 | [`exo-composition`](./exercices/exo-composition) | Composition vs agrégation : bons de commande | `exercices.md` – Exercice 2 |
 | [`exo-dataclasses`](./exercices/exo-dataclasses) | Data classes : gestion de stock | `exercices.md` – Exercice 3 |
 | [`exo-exceptions`](./exercices/exo-exceptions) | Exceptions personnalisées : la banque | `exercices.md` – Exercice 4 |
+| — | Énumérations : helpdesk | `exercices.md` – Exercice 5 |
 
 ### Ressources
 
@@ -71,6 +72,20 @@ Les énoncés se trouvent dans [`exercices/exercices.md`](./exercices/exercices.
 | [`exo-exercice-heritage.pdf`](./ressources/exo-exercice-heritage.pdf) | Énoncé : héritage |
 | [`Exercice Orienté objet - Combat de créature.pdf`](./ressources/Exercice%20Orient%C3%A9%20objet%20-%20Combat%20de%20cr%C3%A9ature.pdf) | Exercice supplémentaire |
 | [`Exercice récapitulatif - Csharquarium.pdf`](./ressources/Exercice%20r%C3%A9capitulatif%20-%20Csharquarium.pdf) | Exercice récapitulatif |
+
+<!-- auto:theorie -->
+## 📖 Théorie
+
+| Fiche | Thème |
+|---|---|
+| [`theorie/01-classes-et-encapsulation.md`](./theorie/01-classes-et-encapsulation.md) | Classes et encapsulation |
+| [`theorie/03-data-model.md`](./theorie/03-data-model.md) | Data model (méthodes spéciales) |
+| [`theorie/04-heritage.md`](./theorie/04-heritage.md) | Héritage simple et multiple |
+| [`theorie/06-polymorphisme-et-classes-abstraites.md`](./theorie/06-polymorphisme-et-classes-abstraites.md) | Polymorphisme et classes abstraites |
+| [`theorie/08-composition-et-agregation.md`](./theorie/08-composition-et-agregation.md) | Héritage, composition et agrégation |
+| [`theorie/09-dataclasses.md`](./theorie/09-dataclasses.md) | Dataclasses |
+| [`theorie/10-exceptions.md`](./theorie/10-exceptions.md) | Exceptions |
+<!-- /auto:theorie -->
 
 ## ▶️ Lancer le code
 
@@ -98,6 +113,18 @@ python demo1_heritage_simple.py
 > ```
 
 > 💡 Sous Windows, remplace `python` par `py` si nécessaire.
+
+<!-- auto:journal -->
+## 🗓️ Journal des séances
+
+| Date | Vu en séance |
+|---|---|
+| 20 octobre 2026 | Classes, instances, attributs et méthodes, encapsulation (`_protégé`, `__privé`, `@property`), modules et packages ; support : Python – Orienté objet (Bstorm) |
+| 21 octobre 2026 | Data model : `__str__` / `__repr__`, `__format__`, comparaisons et `__hash__`, opérateurs, conteneurs, `__call__`, `__enter__` / `__exit__` ; énoncé : classes et encapsulation (école, maison), héritage ; correction : maison |
+| 23 octobre 2026 | Héritage simple et multi-niveaux, `super()`, redéfinition, `isinstance` / `issubclass`, héritage multiple (MRO, diamant, `super()` coopératif, mixins), polymorphisme et duck typing ; énoncé : combat de créatures, Csharquarium |
+| 27 octobre 2026 | Classes abstraites (`ABC`), composition et agrégation, dataclasses (`field()`, `__post_init__`, `frozen`, `order`) ; énoncé : bons de commande, gestion de stock, banque ; correction : bons de commande |
+| 28 octobre 2026 | Exceptions : `try` / `except` / `else` / `finally`, `raise`, exceptions personnalisées ; énoncé : énumérations (helpdesk) ; correction : gestion de stock, banque |
+<!-- /auto:journal -->
 
 ## 📚 Ressources
 
